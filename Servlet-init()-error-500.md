@@ -1,0 +1,1 @@
+Because of the web-xml config settings, dispatcher was not getting initialized.
